@@ -2,10 +2,12 @@
 
 <img src="docs/images/banner.png" width="760" alt="VantaShot — Screenshots and screen recording for macOS" />
 
-One bar for area, window, full screen, scrolling pages, text (OCR), video and GIF.
-Annotate, pin, or copy without leaving the capture. Nothing leaves your Mac.
+Screenshots, screen recording, annotation, and on-device **Arabic and English OCR** for macOS.
+Capture, annotate, pin, or copy. Your captures stay on your Mac.
 
-**[Download for macOS](https://github.com/khaled1174/VantaShot/releases/latest)**
+[العربية](README.ar.md) · [Website](https://khaled1174.github.io/VantaShot/)
+
+**[Download on the Mac App Store](https://apps.apple.com/app/id6829191421?mt=12)**
 &nbsp;·&nbsp;
 [What's new](CHANGELOG.md)
 
@@ -15,20 +17,14 @@ Annotate, pin, or copy without leaving the capture. Nothing leaves your Mac.
 
 ## Download
 
-**[Download the latest version](https://github.com/khaled1174/VantaShot/releases/latest)**,
-then pick the `VantaShot-<version>-arm64.dmg` file under **Assets**.
+**[Get VantaShot on the Mac App Store](https://apps.apple.com/app/id6829191421?mt=12)**.
+The current Mac App Store release is **1.4.3**, published November 26, 2026.
 
-The app is signed with Developer ID and notarized by Apple, so macOS opens it
-without a security warning.
+**Requirements:** macOS 13 Ventura or later and a Mac with Apple silicon (M1 or later).
 
-**Requirements:** macOS 13 Ventura or newer, on a Mac with Apple silicon (M1 or later).
-Intel Macs are not supported yet.
-
-## Install
-
-1. Open the downloaded `.dmg` file.
-2. Drag **VantaShot** into the **Applications** folder.
-3. Open VantaShot from Applications.
+Install from the App Store, then open VantaShot from Applications. The older
+[direct-download releases](https://github.com/khaled1174/VantaShot/releases) are
+kept for reference; the latest GitHub DMG is 1.3.1 and is not the current Store release.
 
 ### Permissions
 
@@ -39,8 +35,6 @@ on from VantaShot **Settings → Permissions and About**.
 | --- | --- |
 | Screen Recording | All screenshots and screen recordings |
 | Microphone | Voiceover in video recordings (optional) |
-| Accessibility | Scrolling capture |
-| Input Monitoring | Showing keystrokes in recordings (optional) |
 
 After you turn on Screen Recording, macOS may ask you to quit and reopen VantaShot.
 
@@ -50,15 +44,18 @@ After you turn on Screen Recording, macOS may ask you to quit and reopen VantaSh
   text, or recording from one bar.
 - **Area, Window, and Full Screen** capture, plus a self-timer and "capture the
   previous area again".
-- **Scrolling capture** for long pages.
-- **Copy text (OCR)** from anything on screen.
-- **Video and GIF recording** with optional microphone, system audio, cursor, and keystrokes.
+- **Manual scrolling capture** for long pages: scroll, add frames, and finish the stitched image.
+- **Arabic and English OCR:** extract and copy text on your Mac, with recognition languages selected by name.
+- **MP4 video and GIF recording:** optional microphone, system audio, and cursor. MP4 offers Balanced or High quality and native pixel dimensions.
 - **Editor** with arrows, shapes, text, highlighter, numbered steps, pixelate,
-  redact, spotlight, and crop.
+  redact, spotlight, and crop. Arabic-capable annotation fonts appear first in the font list; unsaved edits are protected before replacing an image.
 - **Capture cards:** every capture stays on screen until you close it, so you can
   take several and use each one where you need it.
 - **History** of recent captures with search, filters, Select All, bulk delete, and Empty Trash.
 - **Pins:** keep a screenshot floating above other windows.
+
+The app interface is in English. Arabic text recognition and Arabic annotation fonts are supported.
+The Store edition uses manual scrolling and does not include the recording keystroke overlay.
 
 ## How it looks
 
@@ -76,8 +73,9 @@ Recent captures, history, editor, and a desktop-icon toggle, one click from the 
 
 ## Updates
 
-See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. New versions are
-published on the [Releases page](https://github.com/khaled1174/VantaShot/releases).
+See [CHANGELOG.md](CHANGELOG.md) for release notes. Install current updates through the
+[Mac App Store](https://apps.apple.com/app/id6829191421?mt=12).
+For help, visit [Support](https://khaled1174.github.io/VantaShot/support/).
 
 ## License
 

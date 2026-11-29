@@ -1,6 +1,20 @@
 # Changelog
 
-## Unreleased
+## 1.4.3 — 2026-11-26 (Mac App Store)
+
+[Install from the Mac App Store](https://apps.apple.com/app/id6829191421?mt=12).
+
+- Improved Arabic text recognition, language selection, and localized history dates.
+- Arabic-capable annotation fonts and clearer accessibility labels in the editor.
+- Protection for unsaved annotations before replacing an image or closing the app.
+- Screen Recording status and recovery guidance based on actual capture readiness.
+- Visible history and capture-card actions, with the selected save format shown.
+- Native pixel dimensions and Balanced or High MP4 recording quality.
+
+The app interface remains English. These notes describe the published Store edition.
+GitHub DMG downloads are older; use the Store for the current release.
+
+## Earlier development notes
 
 ### Changed
 
